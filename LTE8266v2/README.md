@@ -1,3 +1,4 @@
+<img width="1269" height="922" alt="Capture d’écran 2026-12-26 020346" src="https://github.com/user-attachments/assets/2cd05257-b5ae-48ef-9e89-68ed23630322" />
 # LTE8266 Crystal 2.9.1
 
 Console 2.9.1 uses the unchanged 2.9 firmware. If the board already runs 2.9, open the new HTML file and skip the firmware upload.
