@@ -1,6 +1,11 @@
 Please check on https://www.cellmapper.net/ whether the LTE cell at your current location transmits within the ESP8266’s receive frequency range.
 
 <img width="1183" height="781" alt="Capture d’écran 2026-12-25 233109" src="https://github.com/user-attachments/assets/3088a6a1-7980-4594-a536-be5d4bb1df0f" />
+
+> [!NOTE]
+> You can check the accuracy of the ESP8266’s crystal oscillator using LTE signals.
+> Cell towers use a very accurate frequency reference, so they make a great yardstick.
+
 # ESP8266-LTE
 
 **Receive LTE broadcasts with the Wi-Fi radio inside an ESP8266EX.** The board finds LTE FDD cells, detects their physical cell IDs and decodes the Master Information Block (MIB). A desktop browser can then recover the network codes and selected system information from short bursts of I/Q samples sent over USB.
